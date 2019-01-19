@@ -28,6 +28,8 @@ If stuck at pick up: try and hold the block above the mat and hold it there!
 
 You got it!
 
+In this Augmented Reality game, you will always see this brown bamboo mat, and one or more objects to put on the mat. Look at the object. it will begin glowing when you’ve picked it up. Then visually move the object with your gaze to put it on the mat.
+
 
 
 Royalty free sound:
