@@ -44,9 +44,24 @@ https://www.saebo.com/the-stages-of-stroke-recovery/
 KEY features of Augmented Reality vs conventinal or Virtual reality based approaches
 
 
-ADD
+ADD/ADHD
+Literature
 
-ADHD
+-) https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4864937/pdf/12984_2016_Article_153.pdf
+“Effect of a mixed reality-based intervention on arm, hand, and finger function on chronic stroke”
+(not HMD based - see picture below)
+
+
+-) https://www.ncbi.nlm.nih.gov/pubmed/29968607
+Title: Augmented Reality Glasses and Head-Mounted Display Devices in Healthcare.
+
+Quote: “The international scientific community encourages the usage of the AR wearable technologies like AR glasses in Healthcare.”
+
+
+Regarding the ADHD there is not much. There is something related to the use of Virtual Reality
+
+“The opportunities of virtual reality in the rehabilitation of children with attention deficit hyperactivity disorder: a literature review”, but it says nothing about AR
+
 
 Sensory loss
 
