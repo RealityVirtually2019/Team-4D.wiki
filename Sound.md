@@ -17,3 +17,23 @@ Still to be decided if there should or not be some background music
 
 
 
+Audio cues:
+Very Very Simple: touch the <color> block 
+Simple: (moving a block to a mat)
+Your goal is to move the purple block to the mat. Look at the purple block.
+After 10 seconds if nothing. Make sure to line up the white dot with the purple block! (purple block lights up)
+After 15 more seconds Make sure to hold your gaze on the block! (block grows)
+
+If stuck at pick up: try and hold the block above the mat and hold it there!
+
+You got it!
+
+
+
+Royalty free sound:
+
+Kevin macLeod incompetech
+http://soundbible.com/1746-Ship-Bell.html
+
+
+
